@@ -60,7 +60,7 @@ class AppConfig:
                 ZoneConfig(
                     name="Factory Restricted Area",
                     type="RESTRICTED",
-                    polygon=[[1200, 520], [1820, 520], [1820, 980], [1200, 980]],
+                    polygon=[[1300, 520], [1620, 520], [1820, 980], [1200, 980]],
                     color=[0, 0, 255]
                 )
             ]
